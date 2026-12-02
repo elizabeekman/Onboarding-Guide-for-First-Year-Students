@@ -48,26 +48,26 @@ body {
   background-color: #333;
 }
 
-.intro {
+.one {
   background-color: #f8fafc;
   color: black;
 }
 
-.checklist {
+.two {
   background-color: #dfc077;
   color: black;
   background-size: cover;
   background-position: center;
 }
 
-.resources {
+.three {
   background-color: #d877df;
   color: black;
   background-size: cover;
   background-position: center;
 }
 
-.program {
+.four {
   background-color: #77df9c;
   color: black;
   background-size: cover;
