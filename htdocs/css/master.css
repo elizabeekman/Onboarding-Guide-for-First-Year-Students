@@ -7,17 +7,16 @@
 .navbar {
   display: flex;
   justify-content: space-between; /* Pushes logo left and links right */
-  align-items: center;
-  background-color: #333;
-  padding: 15px 30px;
+  align-content: center;
+  background: linear-gradient(90deg, #B0E4FE, #F8ADFF, #FFE88D);
+  padding: .75rem 1.5rem;
+  font-weight: 800;
 }
 
-/* Style the brand logo */
-.logo {
-  color: white;
-  font-size: 22px;
-  font-weight: bold;
-  text-decoration: none;
+.logo-img {
+  height: 50px; /* Set height and let width scale to avoid stretching */
+  width: auto;
+  display: block;
 }
 
 /* Arrange the list items horizontally */
@@ -29,9 +28,9 @@
 
 /* Style the individual links */
 .nav-links a {
-  color: white;
+  color: #202124;
   text-decoration: none; /* Removes underlines */
-  font-size: 16px;
+  font-size: 18px;
   padding: 8px 12px;
   border-radius: 4px;
   transition: background-color 0.3s;
@@ -39,37 +38,38 @@
 
 /* Add a hover effect */
 .nav-links a:hover {
-  background-color: #555;
+  background-color: #ffffff;
 }
 
 body {
   margin: 0;
   padding: 0;
-  background-color: #333;
+  background-color: #202124;
+  font-family: 'Urbanist', sans-serif;
 }
 
 .one {
   background-color: #f8fafc;
-  color: black;
+  color: #202124;
 }
 
 .two {
   background-color: #dfc077;
-  color: black;
+  color: #202124;
   background-size: cover;
   background-position: center;
 }
 
 .three {
   background-color: #d877df;
-  color: black;
+  color: #202124;
   background-size: cover;
   background-position: center;
 }
 
 .four {
   background-color: #77df9c;
-  color: black;
+  color: #202124;
   background-size: cover;
   background-position: center;
 }
@@ -81,7 +81,7 @@ body {
 }
 
 .bottomnav {
-  background-color: #333;
+  background-color: #1B1C1C;
   color: rgb(255, 255, 255);
   background-size: cover;
   background-position: center;
