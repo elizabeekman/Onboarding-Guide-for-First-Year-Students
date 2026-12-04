@@ -1,132 +1,970 @@
-/* Reset default spacing */
+/* =========================================
+   1. VARIABLES & RESET
+========================================= */
+:root {
+  --white: #ffffff;
+  --bg-subtle: #f5f5f7;
+  --black: #141416;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --border-light: #e4e4e7;
+
+  /* Pastel Accents */
+  --pastel-blue: #bfe8ff;
+  --pastel-pink: #f4baff;
+  --pastel-yellow: #fce79c;
+  --pastel-purple: #dcc8ff;
+  --pastel-lavender: #f3f1fb;
+
+  /* Brand 4-Stop Pastel Gradient */
+  --pastel-gradient: linear-gradient(
+    90deg,
+    #b8e8ff 0%,
+    #e2d8ff 34%,
+    #f6b8ff 68%,
+    #ffe799 100%
+  );
+}
+
 * {
   box-sizing: border-box;
-}
-
-/* Style the main navbar container */
-.navbar {
-  display: flex;
-  justify-content: space-between; /* Pushes logo left and links right */
-  align-content: center;
-  background: linear-gradient(90deg, #B0E4FE, #F8ADFF, #FFE88D);
-  padding: .75rem 1.5rem;
-  font-weight: 800;
-}
-
-.logo-img {
-  height: 50px; /* Set height and let width scale to avoid stretching */
-  width: auto;
-  display: block;
-}
-
-/* Arrange the list items horizontally */
-.nav-links {
-  list-style: none; /* Removes bullet points */
-  display: flex;
-  gap: 20px; /* Adds space between links */
-}
-
-/* Style the individual links */
-.nav-links a {
-  color: #202124;
-  text-decoration: none; /* Removes underlines */
-  font-size: 18px;
-  padding: 8px 12px;
-  border-radius: 4px;
-  transition: background-color 0.3s;
-}
-
-/* Add a hover effect */
-.nav-links a:hover {
-  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  padding: 0;
-  background-color: #202124;
-  font-family: 'Urbanist', sans-serif;
+  background-color: var(--white);
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-.one {
-  background-color: #f8fafc;
-  color: #202124;
-}
-
-.two {
-  background-color: #dfc077;
-  color: #202124;
-  background-size: cover;
-  background-position: center;
-}
-
-.three {
-  background-color: #d877df;
-  color: #202124;
-  background-size: cover;
-  background-position: center;
-}
-
-.four {
-  background-color: #77df9c;
-  color: #202124;
-  background-size: cover;
-  background-position: center;
+main {
+  flex: 1;
 }
 
 .container {
-  max-width: 1100px;
+  width: 100%;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 200px 20px 200px 20px;
+  padding-left: 24px;
+  padding-right: 24px;
 }
 
-.bottomnav {
-  background-color: #1B1C1C;
-  color: rgb(255, 255, 255);
-  background-size: cover;
-  background-position: center;
-  padding: 70px;
+/* =========================================
+   2. GLOBAL TOP NAVBAR
+========================================= */
+.site-header {
+  background: var(--pastel-gradient);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 
-.links-wrapper {
+.nav-inner {
   display: flex;
-  justify-content: space-between; /* Pushes left column and right group apart */
-  align-items: flex-start;
-  flex-wrap: wrap; 
-  /* Creates equal columns that wrap automatically when screen gets narrow */
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 10px; /* Space between columns */
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
 }
 
-
-.link-section {
-  font-family: Arial, sans-serif;
+.logo-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+  text-decoration: none;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 1.65rem;
+  letter-spacing: -0.04em;
+  padding: 2px 8px;
 }
 
-.section-title {
-  font-size: 1.25rem;
+.logo-wordmark .at {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.header-image {
+  width: 75%;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+}
+
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #ffffff;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nav-pill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Resources Dropdown */
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 220px;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: all 0.18s ease;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.dropdown-menu a:hover {
+  background-color: var(--bg-subtle);
+}
+
+/* =========================================
+   3. SHARED TYPOGRAPHY & BUTTONS
+========================================= */
+.breadcrumb {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  padding-top: 32px;
+  margin-bottom: 24px;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.page-header {
+  padding-bottom: 44px;
+}
+
+.page-header h1 {
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
   margin-bottom: 10px;
+}
+
+.page-subtitle {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.page-lead {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 580px;
+  line-height: 1.6;
+}
+
+.badge-yellow { background-color: var(--pastel-yellow); }
+.badge-blue   { background-color: var(--pastel-blue); }
+.badge-pink   { background-color: var(--pastel-pink); }
+.badge-purple { background-color: var(--pastel-purple); }
+
+.dark-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #18181b;
   color: #ffffff;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.link-list {
-  list-style: none; /* Removes default bullets */
-  padding: 0;       /* Removes default left indentation */
-  margin: 0;
+.dark-btn:hover {
+  background-color: #27272a;
+  transform: translateY(-1px);
 }
 
-.link-list li {
-  margin-bottom: 8px; /* Space between each link */
+.outline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #ffffff;
+  color: var(--text-primary);
+  text-decoration: none;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
 }
 
-.link-list a {
-  text-decoration: none; /* Removes default underline */
-  color: #ffffff;
-  transition: color 0.2s ease;
+.outline-btn:hover {
+  background-color: #fafafa;
 }
 
-.link-list a:hover {
-  color: #dbdbdb;
-  text-decoration: underline; /* Adds underline on hover */
+/* =========================================
+   4. HOME PAGE SECTIONS (index.html)
+========================================= */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+  padding-top: 56px;
+  padding-bottom: 52px;
 }
 
+.hero-copy h1 {
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+}
+
+.hero-lead {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.hero-description {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  max-width: 460px;
+}
+
+.gradient-frame {
+  padding: 32px 28px 72px;
+  border-radius: 26px;
+  background: var(--pastel-gradient);
+}
+
+.white-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(30, 30, 60, 0.05);
+  overflow: hidden;
+}
+
+.white-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 22px;
+  border-bottom: 1px solid #ececec;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.white-card-header a {
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.white-card-body {
+  padding: 22px 22px 28px;
+}
+
+.white-card-body h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.white-card-subtitle {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 22px;
+}
+
+.steps-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.step-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.step-item h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.step-item p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Checklist Progress Banner */
+.checklist-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 22px 28px;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  margin-bottom: 56px;
+}
+
+.checklist-banner h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.checklist-banner p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.progress-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  max-width: 400px;
+}
+
+.progress-percent {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.progress-track {
+  width: 100%;
+  height: 6px;
+  background-color: #f4f4f5;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--pastel-gradient);
+  border-radius: 999px;
+}
+
+.checklist-link {
+  text-decoration: none;
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Resources 2x2 Grid */
+.section-title {
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 22px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.resource-card {
+  position: relative;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 22px 24px 22px 34px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.resource-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 12px;
+}
+
+.edge-blue::before   { background-color: var(--pastel-blue); }
+.edge-pink::before   { background-color: var(--pastel-pink); }
+.edge-yellow::before { background-color: var(--pastel-yellow); }
+.edge-purple::before { background-color: var(--pastel-purple); }
+
+.resource-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.mini-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.resource-card p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+/* About Program Band */
+.about-band {
+  background-color: var(--bg-subtle);
+  padding: 64px 0;
+  margin-top: 72px;
+}
+
+.about-band-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.about-band h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.about-band p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 400px;
+  line-height: 1.65;
+}
+
+.brand-showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.big-logo {
+  width: 100%;
+  position: relative;
+}
+
+.gradient-logo-pill {
+width: 100%;
+max-width: 420px;
+padding: 26px 26px;
+border-radius: 18px;
+background: var(--pastel-gradient);
+display: flex;
+align-items: baseline;
+justify-content: center;
+gap: 5px;
+font-weight: 700;
+font-size: clamp(2.25rem, 4vw, 3rem);
+letter-spacing: -0.04em;
+}
+
+.brand-showcase .dark-btn {
+width: 100%;
+border-radius: 999px;
+padding: 9px 18px;
+color: var(--white)
+}
+
+/* =========================================
+5. CAMPUS ORGANIZATIONS (organizations.html)
+========================================= */
+
+.org-list {
+display: flex;
+flex-direction: column;
+gap: 24px;
+margin-bottom: 44px;
+}
+.org-card {
+display: grid;
+grid-template-columns: 180px 1fr;
+align-items: center;
+gap: 36px;
+border: 1px solid var(--border-light);
+border-radius: 18px;
+padding: 28px 36px;
+}
+.org-avatar {
+width: 160px;
+height: 160px;
+border-radius: 50%;
+display: grid;
+place-items: center;
+text-align: center;
+font-weight: 700;
+margin: 0 auto;
+}
+.club-logo {
+display: block;
+margin-left: auto;
+margin-right: auto;
+border-radius: 50%;
+object-fit: cover;
+width: 180px;
+}
+
+.org-details h2 {
+font-size: 1.25rem;
+font-weight: 600;
+margin-bottom: 8px;
+}
+.org-details p {
+font-size: 0.85rem;
+color: var(--text-secondary);
+margin-bottom: 8px;
+}
+.org-details .sub-note {
+color: var(--text-muted);
+font-size: 0.8rem;
+margin-bottom: 18px;
+}
+.org-links-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(160px, 210px));
+gap: 12px 20px;
+}
+.org-links-grid .dark-btn {
+width: 100%;
+border-radius: 999px;
+padding: 9px 18px;
+font-size: 0.84rem;
+}
+
+.org-links-grid .misc-btn {
+width: 100%;
+border-radius: 999px;
+padding: 9px 18px;
+color: var(--white)
+}
+
+/* =========================================
+6. FORMS & TWO-COLUMN SPLIT (mentorship & about)
+========================================= */
+.split-form-section {
+display: grid;
+grid-template-columns: 0.9fr 1.1fr;
+gap: 48px;
+align-items: start;
+padding-bottom: 72px;
+}
+.bullets-with-squares {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 16px;
+margin: 24px 0;
+}
+.bullets-with-squares li {
+display: flex;
+align-items: center;
+gap: 12px;
+font-size: 0.88rem;
+font-weight: 500;
+}
+.color-square {
+width: 18px;
+height: 18px;
+border-radius: 4px;
+flex-shrink: 0;
+}
+.response-note {
+font-size: 0.76rem;
+color: var(--text-muted);
+}
+.form-card {
+border: 1px solid var(--border-light);
+border-radius: 18px;
+padding: 32px;
+background: #ffffff;
+}
+.form-card h2 {
+font-size: 1.25rem;
+font-weight: 600;
+margin-bottom: 4px;
+}
+.form-required-hint {
+font-size: 0.76rem;
+color: var(--text-muted);
+margin-bottom: 20px;
+}
+.form-row-2 {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 14px;
+}
+.form-group {
+margin-bottom: 16px;
+}
+.form-group label {
+display: block;
+font-size: 0.8rem;
+font-weight: 600;
+margin-bottom: 6px;
+}
+
+.form-control {
+width: 100%;
+padding: 10px 14px;
+border: 1px solid var(--border-light);
+border-radius: 10px;
+font-family: inherit;
+font-size: 0.85rem;
+color: var(--text-primary);
+background-color: #ffffff;
+}
+.form-control:focus {
+outline: 2px solid #c4b5fd;
+border-color: transparent;
+}
+textarea.form-control {
+min-height: 110px;
+resize: vertical;
+}
+.form-privacy-note {
+font-size: 0.74rem;
+color: var(--text-muted);
+margin-top: 10px;
+}
+/* =========================================
+7. PORTFOLIO CHECKLIST (checklist.html)
+========================================= */
+.checklist-layout {
+display: grid;
+grid-template-columns: 280px 1fr;
+gap: 44px;
+align-items: start;
+padding-bottom: 64px;
+}
+.progress-sidebar-card {
+border: 1px solid var(--border-light);
+border-radius: 16px;
+padding: 24px;
+}
+.progress-sidebar-card .big-count {
+font-size: 2.35rem;
+font-weight: 700;
+letter-spacing: -0.03em;
+margin: 8px 0 2px;
+}
+.progress-sidebar-card .sub-label {
+font-size: 0.78rem;
+color: var(--text-muted);
+margin-bottom: 16px;
+}
+.checklist-items {
+display: flex;
+flex-direction: column;
+}
+.check-row {
+display: flex;
+align-items: flex-start;
+gap: 16px;
+padding: 18px 0;
+border-bottom: 1px solid var(--border-light);
+}
+.checkbox {
+width: 24px;
+height: 24px;
+border-radius: 6px;
+border: 1.5px solid #d4d4d8;
+display: grid;
+place-items: center;
+font-size: 0.85rem;
+font-weight: 700;
+flex-shrink: 0;
+margin-top: 2px;
+}
+
+input[type="checkbox"] {
+accent-color: var(--pastel-pink)
+}
+
+.check-row h3 {
+font-size: 1rem;
+font-weight: 600;
+margin-bottom: 3px;
+}
+
+.check-row p {
+font-size: 0.82rem;
+color: var(--text-muted);
+}
+/* 3-Column Colored-Top Cards */
+.grid-3 {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+padding-bottom: 72px;
+}
+.tinted-top-card {
+border: 1px solid var(--border-light);
+border-radius: 16px;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+.tinted-top-header {
+padding: 22px;
+min-height: 112px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.tinted-top-header h3 {
+font-size: 1rem;
+font-weight: 600;
+line-height: 1.35;
+}
+.tinted-top-body {
+padding: 18px 22px;
+background: var(--white);
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+.tinted-top-body a {
+text-decoration: none;
+color: var(--text-primary);
+font-weight: 600;
+font-size: 0.88rem;
+}
+/* =========================================
+8. PROGRAM TUTORIALS & ABOUT (tutorials & about)
+========================================= */
+.figma-feature-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 48px;
+align-items: center;
+padding-bottom: 64px;
+}
+.wireframe-mockup {
+background: #ffffff;
+border-radius: 14px;
+overflow: hidden;
+box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+}
+.wireframe-topbar {
+padding: 12px 18px;
+border-bottom: 1px solid #ececec;
+font-size: 0.85rem;
+font-weight: 600;
+}
+.wireframe-body {
+display: grid;
+grid-template-columns: 100px 1fr;
+padding: 18px;
+gap: 16px;
+}
+
+.wireframe-sidebar {
+border-right: 1px solid #ececec;
+font-size: 0.72rem;
+color: var(--text-muted);
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+.wireframe-yellow-box {
+background-color: var(--pastel-yellow);
+border-radius: 10px;
+padding: 14px;
+margin-top: 14px;
+}
+.code-card {
+border: 1px solid var(--border-light);
+border-radius: 16px;
+padding: 24px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+gap: 18px;
+}
+.code-card h3 {
+font-size: 1.05rem;
+font-weight: 600;
+margin-bottom: 8px;
+}
+.code-card p {
+font-size: 0.82rem;
+color: var(--text-muted);
+}
+.about-columns {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 48px;
+padding-bottom: 48px;
+}
+.about-columns h2 {
+font-size: 1.2rem;
+font-weight: 600;
+margin-bottom: 14px;
+}
+.about-columns p {
+font-size: 0.88rem;
+color: var(--text-secondary);
+line-height: 1.65;
+margin-bottom: 14px;
+}
+.about-center-badge {
+display: flex;
+justify-content: center;
+padding: 16px 0 56px;
+}
+.about-page-logo {
+
+}
+.note-box-yellow {
+background-color: #fef3c7;
+border-radius: 12px;
+padding: 18px 20px;
+margin-top: 24px;
+font-size: 0.8rem;
+line-height: 1.55;
+}
+.note-box-yellow strong {
+display: block;
+margin-bottom: 4px;
+}
+/* =========================================
+9. GLOBAL DARK FOOTER
+========================================= */
+.site-footer {
+background-color: var(--black);
+color: #ffffff;
+padding: 56px 0 64px;
+}
+.footer-grid {
+display: grid;
+grid-template-columns: 1.4fr 1fr 1fr 1fr;
+gap: 32px;
+}
+.footer-brand h3 {
+font-size: 1.3rem;
+font-weight: 700;
+margin-bottom: 12px;
+}
+.footer-brand p {
+font-size: 0.78rem;
+color: #a1a1aa;
+max-width: 240px;
+line-height: 1.55;
+}
+.footer-col h4 {
+font-size: 0.82rem;
+font-weight: 700;
+letter-spacing: 0.04em;
+margin-bottom: 14px;
+}
+.footer-col ul {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.footer-col a {
+color: #d4d4d8;
+text-decoration: none;
+font-size: 0.8rem;
+}
+.footer-col a:hover {
+color: #ffffff;
+text-decoration: underline;
+}

@@ -1,92 +1,152 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us</title>
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — UX at Purdue</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="css/master.css" />
 </head>
 <body>
 
-  <!--NAV BAR-->
-    <nav class="navbar">
-        <a href="index.html" class="logo-link">
-          <img src="images/Logo.png" alt="Site Logo" class="logo-img" />
-        </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="contact.html">Contact</a></li>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo-wordmark">
+      <img src="images/Logo.png" alt="UX Design at Purdue" class="header-image"> </a>      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-pill">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="organizations.html" class="nav-pill">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a href="organizations.html">Campus organizations</a></li>
+              <li><a href="programs.html">Mentorship programs</a></li>
+              <li><a href="portfolio.html">Portfolio checklist</a></li>
+              <li><a href="tutorials.html">Program tutorials</a></li>
             </ul>
-    </nav>
+          </li>
+          <li><a href="about.html" class="nav-pill">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
+    <p class="breadcrumb"><a href="index.html">HOME</a> / ABOUT US</p>
 
-    <main class="content">
+    <div class="page-header">
+      <h1>UX Design at Purdue</h1>
+    </div>
 
-        <section class="one">
-          <div class="container">
-             <h1>UX Design at Purdue</h1>
-              <h3>What is UX Design?</h3>
-              <p>UX Design is the process of shaping how people interact with a product, system, or service so it is useful, intuitive, and easy to use. . Rather than focusing mainly on visual styling like a UI designer, UX designers focus on the overall structure and flow behind how a product works.</p>
-              <p>Tasks in the field include conducting user research, wireframing and prototyping, usability testing, organizing user journeys, working with a team to bring a design to life, and more.</p>
-              <p>The UX Design major is part of the Computer Graphics Technology program in the School of Applied and Creative Computing at Purdue University West Lafayette.</p>
-              <h3>Why make this guide?</h3>
-              <p>As students ourselves, we noticed that helpful information for first-years is scattered across many platforms. Freshman have to ask upperclassmen or through the internet to figure out basic information, leading to confusion and missed opportunities. Resources are typically locked behind in-person events or lots of research</p>
-           </div>
-        </section>
+    <!-- Two-Column About Copy -->
+    <section class="about-columns">
+      <div>
+        <h2>What is UX Design?</h2>
+        <p>
+          UX Design is the process of shaping how people interact with a product, system, or service so it is useful, intuitive, and easy to use. Rather than focusing mainly on visual styling like a UI designer, UX designers focus on the overall structure and flow behind how a product works.
+        </p>
+        <p>
+          Tasks in the field include conducting user research, wireframing and prototyping, usability testing, organizing user journeys, working with a team to bring a design to life, and more.
+        </p>
+        <p>
+          The UX Design major is part of the Computer Graphics Technology program in the School of Applied and Creative Computing at Purdue University West Lafayette.
+        </p>
+      </div>
 
-        <section class="two">
-          <div class="container">
-             <h2>THE PROBLEM</h2>
-             <h1>Too many tabs. Not enough clarity.</h1>
-              <p>Important information for first-year UX Design majors at Purdue is scattered across platforms. Students have to ask upperclassmen or dig through old websites for basic answers—while learning complex tools and adapting to college life.</p>
-              <h2>OUR SOLUTION</h2>
-              <h1>One home for your first year.</h1>
-              <p>UX Guide brings department guidelines, software setups, clubs, and community events together. Beginner-friendly tutorials, a portfolio checklist, an events calendar, and mentorship help keep your next step clear.</p>
-           </div>
-        </section>
+      <div>
+        <h2>Why make this guide?</h2>
+        <p>
+          As students ourselves, we noticed that helpful information for first-years is scattered across many platforms. Freshmen have to ask upperclassmen or search through the internet to figure out basic information, leading to confusion and missed opportunities. Resources are typically locked behind in-person events or lots of research.
+        </p>
+        <p>
+          Our website will unify all essential Purdue-specific resources for new UX Design students. We wanted to keep information organized and reduce the feeling of being overwhelmed and confused. It is our hope to promote success among students, attract more students to the major, help maintain a healthy community, and possibly improve student performance long-term.
+        </p>
+      </div>
+    </section>
 
-        <section class="bottomnav">
-        <div class="links-wrapper">
-          <nav class="link-column">
-              <h2 class="section-title">UX at Purdue</h2>
-              <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
-            </nav>
+    <div class="about-center-badge">
+      <div class="gradient-logo-pill">
+        <img src="images/Logo.png" class="big-logo">
+      </div>
+    </div>
 
-            <nav class="link-column">
-              <h2 class="section-title">EXPLORE</h2>
-              <ul class="link-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </nav>
+    <section id="contact" class="split-form-section">
+      <div>
+        <h2 style="font-size: 2rem; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 14px;">
+          Have a question?<br />Have an idea?
+        </h2>
+        <p class="page-lead" style="margin-bottom: 18px;">
+          Do you think we're missing a resource? Do you have a suggestion to improve the website? We'd love to hear it!
+        </p>
+        <p class="response-note">Responses should take 1-3 school days.</p>
 
-            <nav class="link-column">
-              <h2 class="section-title">YOUR RESOURCES</h2>
-              <ul class="link-list">
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="portfolio.html">Portfolio checklist</a></li>
-              </ul>
-            </nav>
+        <div class="note-box-yellow">
+          <strong>NOTE:</strong>
+          For official academic requirements, course policies, or advising questions, always check with Purdue or your academic advisor.
+        </div>
+      </div>
 
-            <nav class="link-column">
-              <h2 class="section-title">KEEP LEARNING</h2>
-              <ul class="link-list">
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-              </ul>
-            </nav>
+      <form class="form-card" action="#" method="post">
+        <h2>Contact us</h2>
+        <p class="form-required-hint">Fields marked * are required.</p>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="contact-first">First name *</label>
+            <input type="text" id="contact-first" name="first-name" class="form-control" placeholder="Your first name" required />
           </div>
-        </section>
+          <div class="form-group">
+            <label for="contact-last">Last name *</label>
+            <input type="text" id="contact-last" name="last-name" class="form-control" placeholder="Your last name" required />
+          </div>
+        </div>
 
+        <div class="form-group">
+          <label for="contact-email">Email address *</label>
+          <input type="email" id="contact-email" name="email" class="form-control" placeholder="you@purdue.edu" required />
+        </div>
+
+        <div class="form-group">
+          <label for="contact-msg">Message *</label>
+          <textarea id="contact-msg" name="message" class="form-control" placeholder="Share your question, idea, or a helpful resource." required></textarea>
+        </div>
+
+        <button type="submit" class="dark-btn">Send message</button>
+        <p class="form-privacy-note">Your information is saved only for this message.</p>
+      </form>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>UX at Purdue</h3>
+        <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>YOUR RESOURCES</h4>
+        <ul>
+          <li><a href="organizations.html">Campus organizations</a></li>
+          <li><a href="programs.html">Mentorship programs</a></li>
+          <li><a href="portfolio.html">Portfolio checklist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KEEP LEARNING</h4>
+        <ul>
+          <li><a href="tutorials.html">Program tutorials</a></li>
+          <li><a href="organizations.html">Organizatiobs</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

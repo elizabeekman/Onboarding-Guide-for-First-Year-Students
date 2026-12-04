@@ -1,99 +1,194 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us</title>
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Tutorials — UX at Purdue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/master.css" />
 </head>
 <body>
 
-  <!--NAV BAR-->
-    <nav class="navbar">
-        <a href="index.html" class="logo-link">
-          <img src="images/Logo.png" alt="Site Logo" class="logo-img" />
-        </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="contact.html">Contact</a></li>
+   <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo-wordmark">
+      <img src="images/Logo.png" alt="UX Design at Purdue" class="header-image"> </a>      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-pill">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="organizations.html" class="nav-pill">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a href="organizations.html">Campus organizations</a></li>
+              <li><a href="programs.html">Mentorship programs</a></li>
+              <li><a href="portfolio.html">Portfolio checklist</a></li>
+              <li><a href="tutorials.html">Program tutorials</a></li>
             </ul>
-    </nav>
+          </li>
+          <li><a href="about.html" class="nav-pill">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
+    <p class="breadcrumb"><a href="index.html">HOME</a> / RESOURCES / PROGRAM TUTORIALS</p>
 
-    <main class="content">
+    <div class="page-header">
+      <h1>New tools. A friendly starting point.</h1>
+      <p class="page-subtitle">Program tutorials</p>
+      <p class="page-lead">
+        Learning new software while managing projects and coursework is a lot. Take it easy with beginner-friendly tutorials and guidance.
+      </p>
+    </div>
 
-        <section class="one">
-          <div class="container">
-             <h1>New tools. A friendly starting point.</h1>
-              <h3>Program tutorials</h3>
-              <p>Learning new software while managing projects and coussework is a lot. Take it easy with beginner-friendly tutorials and guidance.</p>
-           </div>
-        </section>
+    <!-- Figma Feature Split -->
+    <section class="figma-feature-grid">
+      <div>
+        <h2 style="font-size: 1.75rem; font-weight: 600; margin-bottom: 12px;">Your first steps in Figma.</h2>
+        <p class="page-lead" style="margin-bottom: 24px;">
+          Turn ideas into interactable prototypes. Use Figma to explore layouts, build designs, and collaborate with partners.
+        </p>
 
-        <section class="two">
-          <div class="container">
-             <h2>Your first steps in Figma.</h2>
-             <p>Turn ideas into interactable prototypes. Use Figma to explore layouts, build designs, and collaborate with partners.</p>
-             <h3>Figma Design for Beginners Course</h3>
-             <p>A free, hands-on course from Figma. Design a portfolio website while learning frames, text, auto layout, components, and prototyping.</p>
-           </div>
-        </section>
+        <h3 style="font-size: 1.05rem; font-weight: 600; margin-bottom: 8px;">Figma Design for Beginners Course</h3>
+        <p class="page-lead" style="margin-bottom: 22px;">
+          A free, hands-on course from Figma. Design a portfolio website while learning frames, text, auto layout, components, and prototyping.
+        </p>
 
-        <section class="three">
-          <div class="container">
-             <h2>Other Guides</h2>
-           </div>
-        </section>
+        <a href="https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025" target="_blank" rel="noopener" class="dark-btn">Check out free course &#8599;</a>
+      </div>
 
-        <section class="four">
-          <div class="container">
-             <h2>Learn to code in HTML, CSS, and Javascript</h2>
-                <p>Explore the basics of coding needed for classes like CGT 141000, and learn the basic tools necessary to code a website.</p>
-           </div>
-        </section>
-
-        <section class="bottomnav">
-        <div class="links-wrapper">
-          <nav class="link-column">
-              <h2 class="section-title">UX at Purdue</h2>
-              <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">EXPLORE</h2>
-              <ul class="link-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">YOUR RESOURCES</h2>
-              <ul class="link-list">
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="portfolio.html">Portfolio checklist</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">KEEP LEARNING</h2>
-              <ul class="link-list">
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-              </ul>
-            </nav>
+      <div class="gradient-frame" style="padding: 28px;">
+        <div class="wireframe-mockup">
+          <div class="wireframe-topbar">MY FIRST FIGMA WIREFRAME</div>
+          <div class="wireframe-body">
+            <div class="wireframe-sidebar">
+              <strong style="color: #18181b;">Navigation</strong>
+              <span>About me</span>
+              <span>Example work</span>
+              <span>Contact</span>
+            </div>
+            <div>
+              <span style="font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em;">WEBSITE</span>
+              <h4 style="font-size: 1.15rem; font-weight: 700; line-height: 1.2; margin: 4px 0;">Hiiii this is a super cool wireframe!</h4>
+              <div class="wireframe-yellow-box">
+                <strong style="font-size: 0.78rem; display: block;">HEADING</strong>
+                <span style="font-size: 0.75rem;">yap yap yap</span>
+                <div style="font-size: 0.62rem; font-weight: 700; margin-top: 8px;">LOOK AT IT NOW!!!!</div>
+              </div>
+            </div>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
+    <!-- Other Figma Guides -->
+    <section style="padding-bottom: 64px;">
+      <span class="eyebrow">OTHER GUIDES</span>
+      <div class="grid-2">
+        <article class="tinted-top-card">
+          <div class="tinted-top-header badge-blue">
+            <span class="eyebrow" style="margin-bottom: 6px;">FIGMA / VIDEO</span>
+            <h3>Learn with clear visual instruction.</h3>
+          </div>
+          <div class="tinted-top-body">
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 4px;">Figma YouTube channel</h4>
+              <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 16px;">Tutorials and explanations from Figma's official channel.</p>
+            </div>
+            <a href="https://www.youtube.com/@Figma" target="_blank" rel="noopener">Go to channel</a>
+          </div>
+        </article>
+
+        <article class="tinted-top-card">
+          <div class="tinted-top-header badge-pink">
+            <span class="eyebrow" style="margin-bottom: 6px;">FIGMA / VIDEO</span>
+            <h3>A complete detailed introduction for beginners.</h3>
+          </div>
+          <div class="tinted-top-body">
+            <div>
+              <h4 style="font-size: 1rem; margin-bottom: 4px;">Basics of Figma for UX Design</h4>
+              <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 16px;">Learn the essentials before you dive into your first project.</p>
+            </div>
+            <a href="https://youtube.com/playlist?list=PLXDU_eVOJTx5IuSrbtanZHnDuPB3Hx0hq&si=kCBmfz9dfWanECxK" target="_blank" rel="noopener">Go to playlist</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Coding Tutorials -->
+    <section style="padding-bottom: 72px;">
+      <h2 class="section-title" style="margin-bottom: 6px;">Learn to code in HTML, CSS, and Javascript</h2>
+      <p class="page-lead" style="margin-bottom: 24px;">
+        Explore the basics of coding needed for classes like CGT 141000, and learn the basic tools necessary to code a website.
+      </p>
+
+      <div class="grid-2">
+        <article class="code-card">
+          <div>
+            <h3>W3 Schools</h3>
+            <p>Well organized and easy to understand Web building tutorials with lots of examples of how to use HTML, CSS, JavaScript, and more.</p>
+          </div>
+          <div><a href="https://www.w3schools.com/" target="_blank" rel="noopener" class="dark-btn">Go Now</a></div>
+        </article>
+
+        <article class="code-card">
+          <div>
+            <h3>6 Hour HTML and CSS Full Course</h3>
+            <p>A free YouTube tutorial that teaches you how to build websites with HTML and CSS. Additional resources in the description.</p>
+          </div>
+          <div><a href="https://youtu.be/G3e-cpL7ofc?si=SPQyFlz5aa7C4_wX" target="_blank" rel="noopener" class="dark-btn">Go Now</a></div>
+        </article>
+
+        <article class="code-card">
+          <div>
+            <h3>Intro to Visual Studio Code</h3>
+            <p>Learn the key features of Visual Studio Code. Work with files, learn how to preview and debug, customize settings, explore optional extensions, and save your work.</p>
+          </div>
+          <div><a href="https://code.visualstudio.com/docs/introvideos/basics" target="_blank" rel="noopener" class="dark-btn">Go Now</a></div>
+        </article>
+
+        <article class="code-card">
+          <div>
+            <h3>How to Build Your Own Website</h3>
+            <p>Learn the basics of web development to build your own website. Learn HTML and CSS fundamentals and practice your new skills with real-world projects.</p>
+          </div>
+          <div><a href="https://www.codecademy.com/learn/paths/learn-how-to-build-websites" target="_blank" rel="noopener" class="dark-btn">Go Now</a></div>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>UX at Purdue</h3>
+        <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>YOUR RESOURCES</h4>
+        <ul>
+          <li><a href="organizations.html">Campus organizations</a></li>
+          <li><a href="programs.html">Mentorship programs</a></li>
+          <li><a href="portfolio.html">Portfolio checklist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KEEP LEARNING</h4>
+        <ul>
+          <li><a href="tutorials.html">Program tutorials</a></li>
+          <li><a href="organizations.html">Organizatiobs</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

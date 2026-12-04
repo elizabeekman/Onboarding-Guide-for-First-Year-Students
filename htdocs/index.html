@@ -12,86 +12,188 @@
 </head>
 <body>
 
-  <!--NAV BAR-->
-    <nav class="navbar">
-          <a href="index.html" class="logo-link">
-            <img src="images/Logo.png" alt="Site Logo" class="logo-img" />
-          </a>
-            <ul class="nav-links">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About</a></li>
-              <li><a href="organizations.html">Organizations</a></li>
-              <li><a href="programs.html">Programs</a></li>
-              <li><a href="tutorials.html">Tutorials</a></li>
-              <li><a href="events.html">Events</a></li>
-              <li><a href="contact.html">Contact</a></li>
+ 
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo-wordmark">
+      <img src="images/Logo.png" alt="UX Design at Purdue" class="header-image"> </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-pill">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="organizations.html" class="nav-pill">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a href="organizations.html">Campus organizations</a></li>
+              <li><a href="programs.html">Mentorship programs</a></li>
+              <li><a href="portfolio.html">Portfolio checklist</a></li>
+              <li><a href="tutorials.html">Program tutorials</a></li>
             </ul>
-    </nav>
+          </li>
+          <li><a href="about.html" class="nav-pill">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <main class="content">
+  <main>
+    <!-- Hero -->
+    <section class="hero-section container">
+      <div class="hero-copy">
+        <h1>Here to help make your first year a little more clear.</h1>
+        <p class="hero-lead">The student-led hub for UX Design at Purdue.</p>
+        <p class="hero-description">
+          From your first Figma file to your first portfolio review.<br />
+          Find the tools, people, and next steps you need, skipping the
+          endless searching and confusion. Built with beginners in mind,
+          made to help you belong.
+        </p>
+      </div>
 
-        <section class="one">
-          <div class="container">
-             <h1>Here to help make your first year a little more clear.</h1>
-              <h3>The student-led hub for UX Design at Purdue.</h3>
-              <p>From your first Figma file to your first portfolio review. Find the tools, people, and next steps you need, skipping the endless searching and confusion. Built with beginners in mind, made to help you belong.</p>
-           </div>
-        </section>
-
-        <section class="two">
-          <div class="container">
-             <h2>YOUR FIRST-YEAR CHECKLIST</h2>
-           </div>
-        </section>
-
-        <section class="three">
-          <div class="container">
-             <h2>All of the resources you need.</h2>
-           </div>
-        </section>
-
-        <section class="four">
-          <div class="container">
-             <h2>Good design starts with good questions.</h2>
-                <p>UX Design is about understanding people and shaping experiences around their needs. At Purdue, your journey begins with curiosity, collaboration, and learning by doing.</p>
-           </div>
-        </section>
-
-        <section class="bottomnav">
-        <div class="links-wrapper">
-          <nav class="link-column">
-              <h2 class="section-title">UX at Purdue</h2>
-              <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">EXPLORE</h2>
-              <ul class="link-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">YOUR RESOURCES</h2>
-              <ul class="link-list">
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="portfolio.html">Portfolio checklist</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">KEEP LEARNING</h2>
-              <ul class="link-list">
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-              </ul>
-            </nav>
+      <div class="gradient-frame">
+        <article class="white-card">
+          <div class="white-card-header">
+            <span>MY UX SPACE</span>
+            <a href="portfolio.html" aria-label="Open My UX Space"></a>
           </div>
-        </section>
+          <div class="white-card-body">
+            <h2>Start your design career now</h2>
+            <p class="white-card-subtitle">Small steps, strong start.</p>
+            <ol class="steps-list">
+              <li class="step-item">
+                <span class="step-badge badge-yellow">1</span>
+                <div>
+                  <h3>Get familiar with design tools</h3>
+                  <p>Figma, Adobe, and everything you need</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge badge-blue">2</span>
+                <div>
+                  <h3>Find your community</h3>
+                  <p>Meet the people learning alongside you</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-badge badge-pink">3</span>
+                <div>
+                  <h3>Start your portfolio</h3>
+                  <p>Start early and get ahead of the game</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <!-- Checklist Progress Bar -->
+    <section class="container">
+      <div class="checklist-banner">
+        <div>
+          <h2>YOUR FIRST-YEAR CHECKLIST</h2>
+          <p>4 of 6 steps complete - Preview not saved</p>
+        </div>
+        <div class="progress-group">
+          <span class="progress-percent">67%</span>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 67%;"></div>
+          </div>
+        </div>
+        <a href="portfolio.html" class="checklist-link">View checklist</a>
+      </div>
+    </section>
+
+    <!-- Resource Cards -->
+    <section class="container">
+      <h2 class="section-title">All of the resources you need.</h2>
+      <div class="grid-2">
+        <article class="resource-card edge-blue">
+          <div class="resource-card-top">
+            <span class="mini-num badge-blue">1</span>
+            <h3>Campus organizations</h3>
+          </div>
+          <p>Find your people through UX clubs, creative communities, and campus organizations.</p>
+          <a href="organizations.html" class="outline-btn">Find your community</a>
+        </article>
+
+        <article class="resource-card edge-pink">
+          <div class="resource-card-top">
+            <span class="mini-num badge-pink">2</span>
+            <h3>Mentorship programs</h3>
+          </div>
+          <p>Ask questions, share drafts, and get guidance from someone knowledgeable.</p>
+          <a href="programs.html" class="outline-btn">Get a mentor</a>
+        </article>
+
+        <article class="resource-card edge-yellow">
+          <div class="resource-card-top">
+            <span class="mini-num badge-yellow">3</span>
+            <h3>Portfolio checklist</h3>
+          </div>
+          <p>From your first wireframe to a real case study, one step at a time.</p>
+          <a href="portfolio.html" class="outline-btn">Build your portfolio</a>
+        </article>
+
+        <article class="resource-card edge-purple">
+          <div class="resource-card-top">
+            <span class="mini-num badge-purple">4</span>
+            <h3>Program tutorials</h3>
+          </div>
+          <p>Get comfortable with things like Figma, HTML/CSS, and more with beginner-friendly tutorials.</p>
+          <a href="tutorials.html" class="outline-btn">Learn now</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Program Band -->
+    <section class="about-band">
+      <div class="container about-band-grid">
+        <div>
+          <span class="eyebrow">ABOUT OUR PROGRAM</span>
+          <h2>Good design starts<br />with good questions.</h2>
+          <p>
+            UX Design is about understanding people and shaping experiences around their needs.
+            At Purdue, your journey begins with curiosity, collaboration, and learning by doing.
+          </p>
+        </div>
+        <div class="brand-showcase">
+          <div class="gradient-logo-pill">
+          <img src="images/Logo.png" class="big-logo">
+          </div>
+          <a href="about.html" class="dark-btn" style="width: 100%; max-width: 280px;">About Us</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>UX at Purdue</h3>
+        <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>YOUR RESOURCES</h4>
+        <ul>
+          <li><a href="organizations.html">Campus organizations</a></li>
+          <li><a href="programs.html">Mentorship programs</a></li>
+          <li><a href="portfolio.html">Portfolio checklist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KEEP LEARNING</h4>
+        <ul>
+          <li><a href="tutorials.html">Program tutorials</a></li>
+          <li><a href="organizations.html">Organizatiobs</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
-</html>

@@ -1,88 +1,132 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us</title>
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentorship Programs — UX at Purdue</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="css/master.css" />
 </head>
 <body>
 
-  <!--NAV BAR-->
-    <nav class="navbar">
-        <a href="index.html" class="logo-link">
-          <img src="images/Logo.png" alt="Site Logo" class="logo-img" />
-        </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="contact.html">Contact</a></li>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo-wordmark">
+      <img src="images/Logo.png" alt="UX Design at Purdue" class="header-image"> </a>      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-pill">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="organizations.html" class="nav-pill">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a href="organizations.html">Campus organizations</a></li>
+              <li><a href="programs.html">Mentorship programs</a></li>
+              <li><a href="portfolio.html">Portfolio checklist</a></li>
+              <li><a href="tutorials.html">Program tutorials</a></li>
             </ul>
-    </nav>
+          </li>
+          <li><a href="about.html" class="nav-pill">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
+    <p class="breadcrumb"><a href="index.html">HOME</a> / RESOURCES / MENTORSHIP PROGRAMS</p>
 
-    <main class="content">
+    <div class="page-header">
+      <h1>Get guidance with a mentor!</h1>
+      <p class="page-subtitle">Mentorship programs</p>
+      <p class="page-lead">
+        Ask questions, share drafts, and get advice from actual UX Design students who have experience and knowledge.
+      </p>
+    </div>
 
-        <section class="one">
-          <div class="container">
-             <h1>Get guidance with a mentor!</h1>
-              <h3>Mentorship programs</h3>
-              <p>Ask questions, share drafts, and get advice from actual UX design students, who have experience and knowlege.</p>
-           </div>
-        </section>
+    <section class="split-form-section">
+      <div>
+        <span class="eyebrow">ONE CONVERSATION CAN HELP</span>
+        <h2 style="font-size: 1.85rem; font-weight: 600; letter-spacing: -0.02em;">Connect with someone</h2>
 
-        <section class="two">
-          <div class="container">
-             <h2>ONE CONVERSATION CAN HELP</h2>
-             <h1>Connect with someone</h1>
-             <p>Talk through your first-year quesitons</p>
-             <p>Get feedback on works in progress</p>
-             <p>Get advice from an upperclassmen</p>
-             <p>Responses should take 1-3 school days</p>
-           </div>
-        </section>
+        <ul class="bullets-with-squares">
+          <li><span class="color-square badge-blue"></span>Talk through your first-year questions.</li>
+          <li><span class="color-square badge-pink"></span>Get feedback on works in progress.</li>
+          <li><span class="color-square badge-yellow"></span>Get advice from an upperclassman.</li>
+        </ul>
 
-        <section class="bottomnav">
-        <div class="links-wrapper">
-          <nav class="link-column">
-              <h2 class="section-title">UX at Purdue</h2>
-              <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
-            </nav>
+        <p class="response-note">Responses should take 1-3 school days.</p>
+      </div>
 
-            <nav class="link-column">
-              <h2 class="section-title">EXPLORE</h2>
-              <ul class="link-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </nav>
+      <form class="form-card" action="#" method="post">
+        <h2>Send a request</h2>
+        <p class="form-required-hint">Fields marked * are required.</p>
 
-            <nav class="link-column">
-              <h2 class="section-title">YOUR RESOURCES</h2>
-              <ul class="link-list">
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="portfolio.html">Portfolio checklist</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">KEEP LEARNING</h2>
-              <ul class="link-list">
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-              </ul>
-            </nav>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="first-name">First name *</label>
+            <input type="text" id="first-name" name="first-name" class="form-control" placeholder="Your first name" required />
           </div>
-        </section>
+          <div class="form-group">
+            <label for="last-name">Last name *</label>
+            <input type="text" id="last-name" name="last-name" class="form-control" placeholder="Your last name" required />
+          </div>
+        </div>
 
+        <div class="form-group">
+          <label for="purdue-email">Purdue email *</label>
+          <input type="email" id="purdue-email" name="purdue-email" class="form-control" placeholder="user@purdue.edu" required />
+        </div>
+
+        <div class="form-group">
+          <label for="topic">I'm looking for *</label>
+          <select id="topic" name="topic" class="form-control" required>
+            <option value="" disabled selected>Select a topic</option>
+            <option value="first-year">First-year course and major questions</option>
+            <option value="portfolio">Portfolio or case study review</option>
+            <option value="general">General upperclassman advice</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" class="form-control" placeholder="What's on your mind? Share a question or a goal."></textarea>
+        </div>
+
+        <button type="submit" class="dark-btn">Submit Request</button>
+        <p class="form-privacy-note">Your information is saved only for this request.</p>
+      </form>
+    </section>
   </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>UX at Purdue</h3>
+        <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>YOUR RESOURCES</h4>
+        <ul>
+          <li><a href="organizations.html">Campus organizations</a></li>
+          <li><a href="programs.html">Mentorship programs</a></li>
+          <li><a href="portfolio.html">Portfolio checklist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KEEP LEARNING</h4>
+        <ul>
+          <li><a href="tutorials.html">Program tutorials</a></li>
+          <li><a href="organizations.html">Organizatiobs</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
-</html>

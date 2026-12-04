@@ -1,82 +1,179 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us</title>
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Checklist — UX at Purdue</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="css/master.css" />
 </head>
 <body>
 
-  <!--NAV BAR-->
-    <nav class="navbar">
-        <a href="index.html" class="logo-link">
-          <img src="images/Logo.png" alt="Site Logo" class="logo-img" />
-        </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="contact.html">Contact</a></li>
+   <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo-wordmark">
+      <img src="images/Logo.png" alt="UX Design at Purdue" class="header-image"> </a>      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-pill">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="organizations.html" class="nav-pill">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a href="organizations.html">Campus organizations</a></li>
+              <li><a href="programs.html">Mentorship programs</a></li>
+              <li><a href="portfolio.html">Portfolio checklist</a></li>
+              <li><a href="tutorials.html">Program tutorials</a></li>
             </ul>
-    </nav>
+          </li>
+          <li><a href="about.html" class="nav-pill">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
+    <p class="breadcrumb"><a href="index.html">HOME</a> / RESOURCES / PORTFOLIO CHECKLIST</p>
 
-    <main class="content">
+    <div class="page-header">
+      <h1>Your projects in one digital portfolio</h1>
+    </div>
 
-        <section class="one">
-          <div class="container">
-             <h1>Your projects in one digital portfolio</h1>
-           </div>
-        </section>
+    <!-- Checklist Split Section -->
+    <section class="checklist-layout">
+      <aside class="progress-sidebar-card">
+        <span class="eyebrow">YOUR FIRST UX PROJECT</span>
+        <div class="big-count">02 / 06</div>
+        <p class="sub-label">steps complete</p>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 33%;"></div>
+        </div>
+      </aside>
 
-        <section class="two">
-          <div class="container">
-             <h2>Helpful Links</h2>
-             <h1>Don't know where to start? Maybe these will help.</h1>
-           </div>
-        </section>
-
-        <section class="bottomnav">
-        <div class="links-wrapper">
-          <nav class="link-column">
-              <h2 class="section-title">UX at Purdue</h2>
-              <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">EXPLORE</h2>
-              <ul class="link-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">YOUR RESOURCES</h2>
-              <ul class="link-list">
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="portfolio.html">Portfolio checklist</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">KEEP LEARNING</h2>
-              <ul class="link-list">
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-              </ul>
-            </nav>
+      <div class="checklist-items">
+        <div class="check-row">
+          <input type="checkbox" class="checkbox" id="checkbox">
+          <label for="checkbox"></label>
+          <div>
+            <h3>Define a problem</h3>
+            <p>Who is it for? What's the problem? Why does it matter?</p>
           </div>
-        </section>
+        </div>
 
+        <div class="check-row">
+          <input type="checkbox" class="checkbox" id="checkbox">
+          <label for="checkbox"></label>
+          <div>
+            <h3>Show what you learned</h3>
+            <p>Include research notes and 2-3 insights.</p>
+          </div>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" class="checkbox" id="checkbox">
+          <label for="checkbox"></label>
+          <div>
+            <h3>Design a fix</h3>
+            <p>Use your knowledge of user interaction, psychology, and visual design to create a working solution.</p>
+          </div>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" class="checkbox" id="checkbox">
+          <label for="checkbox"></label>
+          <div>
+            <h3>Testing and revisions</h3>
+            <p>Test your product and revise based on peer feedback. Check readability and accessibility.</p>
+          </div>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" class="checkbox" id="checkbox">
+          <label for="checkbox"></label>
+          <div>
+            <h3>Explain your design decisions</h3>
+            <p>Show the thought process behind your choices and how they affect user experience.</p>
+          </div>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" class="checkbox" id="checkbox">
+          <label for="checkbox"></label>
+          <div>
+            <h3>Mock-up and presentation</h3>
+            <p>Show off your design in a professional and appealing manner.</p>
+          </div>
+        </div>
+
+        <p class="response-note" style="margin-top: 14px;">Illustrative progress - Not saved</p>
+      </div>
+    </section>
+
+    <!-- Helpful Links 3-Column Section -->
+    <section>
+      <span class="eyebrow">Helpful Links</span>
+      <h2 class="section-title">Don't know where to start? Maybe these will help.</h2>
+
+      <div class="grid-3">
+        <article class="tinted-top-card">
+          <div class="tinted-top-header badge-blue">
+            <h3>How to create your first UX Case Study (Beginner Tutorial Video)</h3>
+          </div>
+          <div class="tinted-top-body">
+            <a href="#">Go now</a>
+          </div>
+        </article>
+
+        <article class="tinted-top-card">
+          <div class="tinted-top-header badge-pink">
+            <h3>How to design your first UX Portfolio (Beginner Tutorial Video)</h3>
+          </div>
+          <div class="tinted-top-body">
+            <a href="#">Go now</a>
+          </div>
+        </article>
+
+        <article class="tinted-top-card">
+          <div class="tinted-top-header badge-yellow">
+            <h3>FREE UX Design Portfolio Guide</h3>
+          </div>
+          <div class="tinted-top-body">
+            <a href="#">Go now</a>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>UX at Purdue</h3>
+        <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>YOUR RESOURCES</h4>
+        <ul>
+          <li><a href="organizations.html">Campus organizations</a></li>
+          <li><a href="programs.html">Mentorship programs</a></li>
+          <li><a href="portfolio.html">Portfolio checklist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KEEP LEARNING</h4>
+        <ul>
+          <li><a href="tutorials.html">Program tutorials</a></li>
+          <li><a href="organizations.html">Organizatiobs</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

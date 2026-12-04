@@ -1,90 +1,124 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us</title>
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Organizations — UX at Purdue</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="css/master.css" />
 </head>
 <body>
 
-  <!--NAV BAR-->
-    <nav class="navbar">
-        <a href="index.html" class="logo-link">
-          <img src="images/Logo.png" alt="Site Logo" class="logo-img" />
-        </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="contact.html">Contact</a></li>
+   <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo-wordmark">
+      <img src="images/Logo.png" alt="UX Design at Purdue" class="header-image"> </a>      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-pill">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="organizations.html" class="nav-pill">Resources</a>
+            <ul class="dropdown-menu">
+              <li><a href="organizations.html">Campus organizations</a></li>
+              <li><a href="programs.html">Mentorship programs</a></li>
+              <li><a href="portfolio.html">Portfolio checklist</a></li>
+              <li><a href="tutorials.html">Program tutorials</a></li>
             </ul>
-    </nav>
+          </li>
+          <li><a href="about.html" class="nav-pill">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <main class="container">
+    <p class="breadcrumb"><a href="index.html">HOME</a> / RESOURCES / CAMPUS ORGANIZATIONS</p>
 
-    <main class="content">
+    <div class="page-header">
+      <h1>Find your people!</h1>
+      <p class="page-subtitle">Campus organizations</p>
+      <p class="page-lead">
+        Make connections outside of class. Find new communities, meet people similar to you, or try something new!
+      </p>
+    </div>
 
-        <section class="one">
-          <div class="container">
-             <h1>Find your people!</h1>
-              <h3>Campus organizations</h3>
-              <p>Make connections outside of class. Find new communities, meet people similar to you, or try something new!</p>
-           </div>
-        </section>
-
-        <section class="two">
-          <div class="container">
-             <h2>3 places to start</h2>
-           </div>
-        </section>
-
-        <section class="three">
-          <div class="container">
-             <h2>NOT SURE WHERE TO GO?</h2>
-                <p>Browse upcoming meetings to try things out!</p>
-           </div>
-        </section>
-
-        <section class="bottomnav">
-        <div class="links-wrapper">
-          <nav class="link-column">
-              <h2 class="section-title">UX at Purdue</h2>
-              <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">EXPLORE</h2>
-              <ul class="link-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">YOUR RESOURCES</h2>
-              <ul class="link-list">
-                <li><a href="organizations.html">Organizations</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="portfolio.html">Portfolio checklist</a></li>
-              </ul>
-            </nav>
-
-            <nav class="link-column">
-              <h2 class="section-title">KEEP LEARNING</h2>
-              <ul class="link-list">
-                <li><a href="tutorials.html">Tutorials</a></li>
-                <li><a href="events.html">Events</a></li>
-              </ul>
-            </nav>
+    <section class="org-list">
+      <!-- Org 1 -->
+      <article class="org-card">
+        <img src="images/puxdclub.jpg" class="club-logo">
+        <div class="org-details">
+          <h2>Purdue UX Design Club</h2>
+          <p>A student organization that serves the needs of students interested in User Experience Design.</p>
+          <p class="sub-note">Find peers in your major, learn about UX opportunities, and grow your skills outside of class.</p>
+          <div class="org-links-grid">
+            <a href="#" class="dark-btn">Instagram</a>
+            <a href="#" class="dark-btn">Slack</a>
+            <a href="#" class="dark-btn">BoilerLink</a>
           </div>
-        </section>
+        </div>
+      </article>
 
+      <article class="org-card">
+        <img src="images/wit.jpg" class="club-logo">
+        <div class="org-details">
+          <h2>Women in Technology</h2>
+          <p>A student organization at Purdue University dedicated to the success of women in technology fields.</p>
+          <p class="sub-note">Meet fellow UX Design majors and upperclassmen, and meet women in other technological majors!</p>
+          <div class="org-links-grid">
+            <a href="#" class="dark-btn">Instagram</a>
+            <a href="#" class="dark-btn">Discord</a>
+            <a href="#" class="dark-btn">BoilerLink</a>
+            <a href="#" class="dark-btn">LinkedIn</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="org-card">
+          <img src="images/psacc.jpg" class="club-logo">
+        <div class="org-details">
+          <h2>Purdue School of Applied and Creative Computing</h2>
+          <p>The school for CGT and CIT majors who are exploring computing, design, and innovation.</p>
+          <p class="sub-note">Find department information and other official academic resources. Check out the helpful events hosted for students.</p>
+          <div class="org-links-grid">
+            <a href="#" class="dark-btn">Instagram</a>
+            <a href="#" class="dark-btn">Official Site</a>
+            <a href="#" class="dark-btn">Facebook</a>
+            <a href="#" class="dark-btn">LinkedIn</a>
+          </div>
+        </div>
+      </article>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>UX at Purdue</h3>
+        <p>Made for first-year UX Design students at Purdue University, West Lafayette.</p>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>YOUR RESOURCES</h4>
+        <ul>
+          <li><a href="organizations.html">Campus organizations</a></li>
+          <li><a href="programs.html">Mentorship programs</a></li>
+          <li><a href="portfolio.html">Portfolio checklist</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KEEP LEARNING</h4>
+        <ul>
+          <li><a href="tutorials.html">Program tutorials</a></li>
+          <li><a href="organizations.html">Organizatiobs</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
-</html>
